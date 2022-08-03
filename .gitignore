@@ -1,6 +1,5 @@
 # personal venv or text editor configurations
 venv
-.vscode
 
 # pycache files from all modules
 commerceapp/__pycache__
@@ -16,3 +15,5 @@ cart/migrations/__pycache__
 userprofile/__pycache__
 userprofile/migrations/__pycache__
 api/__pycache__
+config.bat
+node_modules
