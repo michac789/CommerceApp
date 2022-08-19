@@ -1,6 +1,7 @@
 # personal venv or text editor configurations
 venv
-.vscode
 
 # pycache files from all modules
 __pycache__/
+config.bat
+node_modules
